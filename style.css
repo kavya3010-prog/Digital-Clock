@@ -1,0 +1,59 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.clock-box{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    color:white;
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    width:400px;
+}
+
+.clock-box h1{
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+#clock{
+    font-size:3rem;
+    font-weight:bold;
+    letter-spacing:3px;
+    margin-bottom:15px;
+}
+
+#date{
+    font-size:1.2rem;
+    opacity:0.9;
+}
+
+@media(max-width:500px){
+    .clock-box{
+        width:90%;
+        padding:25px;
+    }
+
+    #clock{
+        font-size:2rem;
+    }
+}
